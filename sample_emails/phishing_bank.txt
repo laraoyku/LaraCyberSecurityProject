@@ -1,0 +1,6 @@
+Urgent! Your online banking account has been locked due to suspicious activity.
+
+Click this link immediately to verify your password and restore access:
+http://secure-bank-login.example.xyz
+
+Failure to verify within 24 hours will result in permanent suspension.
